@@ -21,6 +21,6 @@
 
 ## 相关专题
 
-[AI 应用与集成](https://github.com/CollectAIRelated) · [Unity 总目录与通用组件](https://github.com/AboutUnity) · [Python 学习与应用](https://github.com/AboutPythonPersonal) · [游戏开发实验室](https://github.com/Game-Challenge)
+[AI 应用与集成](https://github.com/CollectAIRelated) · [Unity 总目录与通用组件](https://github.com/AboutUnity) · [Python 学习与应用](https://github.com/AboutPythonDev) · [游戏开发实验室](https://github.com/Game-Challenge)
 
 [查看全部仓库](https://github.com/orgs/AboutAIAgents/repositories)
